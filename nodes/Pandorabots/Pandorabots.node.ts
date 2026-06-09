@@ -3,14 +3,14 @@ import { NodeConnectionTypes, type INodeType, type INodeTypeDescription } from '
 
 export class Pandorabots implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'pandorabots',
+		displayName: 'Pandorabots',
 		name: 'N8nDevPandorabots',
 		icon: { light: 'file:./pandorabots.svg', dark: 'file:./pandorabots.dark.svg' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'AIaaS provides API access to our bot hosting platform and SDKs, allowing developers to easily integrate conversational interfaces into applications',
-		defaults: { name: 'pandorabots' },
+		defaults: { name: 'Pandorabots' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

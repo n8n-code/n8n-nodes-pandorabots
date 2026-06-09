@@ -13,7 +13,7 @@ Every time you connect n8n to pandorabots, you waste hours mapping endpoints, de
 
 **What if connecting n8n to pandorabots took 5 minutes, not half a day?**
 
-This node gives you **1+ resources** out of the box: **Pandorabots Api Swagger 1 3**: with full CRUD operations, typed parameters, and zero manual configuration.
+This node gives you **1+ resources** out of the box: **Pandorabots API Swagger 1 3**: with full CRUD operations, typed parameters, and zero manual configuration.
 
 ---
 
@@ -53,8 +53,6 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
 
 
 ---

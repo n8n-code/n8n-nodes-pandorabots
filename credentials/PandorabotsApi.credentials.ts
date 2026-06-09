@@ -8,7 +8,7 @@ import type {
 export class PandorabotsApi implements ICredentialType {
 	name = 'N8nDevPandorabotsApi';
 
-	displayName = 'pandorabots API';
+	displayName = 'Pandorabots API';
 
 	icon: Icon = { light: 'file:../nodes/Pandorabots/pandorabots.svg', dark: 'file:../nodes/Pandorabots/pandorabots.dark.svg' };
 
@@ -22,7 +22,7 @@ export class PandorabotsApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'https://api.example.com',
-			description: 'The base URL of your pandorabots API server',
+			description: 'The base URL of your Pandorabots API server',
 		},
 		{
 			displayName: 'API Key',
